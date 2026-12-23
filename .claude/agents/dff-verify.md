@@ -25,7 +25,7 @@ don't re-apply anything, just test what's there.
 - **Values AND formats.** `validate_output.py` checks cell values only — that
   alone is why 23 bundles were once marked PASS internally while FAS failed
   them for months. Always also run
-  `C:\Users\rajeai1\dff_scratch\validate_full.py` (or the regression harness's
+  `C:\Users\<you>\dff_scratch\validate_full.py` (or the regression harness's
   format check) for number/date formats, column sequence, row counts, min/max.
 - **Multi-month, not single-month.** A rule that matches one month can match
   by coincidence. Verify at minimum: the month(s) the tracker/diagnosis

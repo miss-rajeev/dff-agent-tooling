@@ -27,7 +27,7 @@ the existing diagnosis file in place rather than starting over.
 
 2. **Tracker lookup.** Find the newest
    `Distributor Finance Automation Status(Master File) (N).csv` under
-   `C:\Users\rajeai1\Downloads\` by mtime (don't assume highest N is newest).
+   `C:\Users\<you>\Downloads\` by mtime (don't assume highest N is newest).
    Read it `cp1252`, header on row index 2. Confirm the column layout against
    the actual header row before trusting fixed indices — it has shifted before.
    Known-good layout as of 2026-12: H5=col D, Division=col C, Input
@@ -53,7 +53,7 @@ the existing diagnosis file in place rather than starting over.
 5. **Run the bundle** against the repro inputs:
    `.venv312/Scripts/python.exe run_pipeline.py --stable-key "<key>" --input <files> --month MM --year YYYY`
    and compare to the FAS reference with `validate_output.py` plus, if
-   present, `C:\Users\rajeai1\dff_scratch\validate_full.py` (formats, column
+   present, `C:\Users\<you>\dff_scratch\validate_full.py` (formats, column
    sequence, row counts, min/max — values-only is not sufficient; FAS checks
    formats too).
 
